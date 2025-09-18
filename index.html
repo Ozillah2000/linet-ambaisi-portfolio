@@ -115,6 +115,35 @@
     /* Reveal */
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
     .reveal.show{opacity:1;transform:none}
+
+    /* Gallery */
+.gallery {
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid var(--stroke);
+  box-shadow: var(--shadow);
+  margin-bottom: 40px;
+}
+.slides {
+  display: flex;
+  width: calc(100% * 6);
+  animation: slide 30s linear infinite;
+}
+.slides img {
+  width: 100%;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+@keyframes slide {
+  0%   { transform: translateX(0%); }
+  16.6% { transform: translateX(-100%); }
+  33.2% { transform: translateX(-200%); }
+  49.8% { transform: translateX(-300%); }
+  66.4% { transform: translateX(-400%); }
+  83%   { transform: translateX(-500%); }
+  100%  { transform: translateX(0%); }
+}
+
   </style>
 </head>
 <body>
@@ -170,6 +199,26 @@
           </div>
         </div>
       </section>
+
+
+            <!-- Image Gallery -->
+      <section id="gallery" class="reveal">
+        <h2>Gallery</h2>
+        <div class="gallery">
+          <div class="slides">
+            <img src="https://via.placeholder.com/900x400?text=Image+1" alt="Gallery image 1">
+            <img src="https://via.placeholder.com/900x400?text=Image+2" alt="Gallery image 2">
+            <img src="https://via.placeholder.com/900x400?text=Image+3" alt="Gallery image 3">
+            <img src="https://via.placeholder.com/900x400?text=Image+4" alt="Gallery image 4">
+            <img src="https://via.placeholder.com/900x400?text=Image+5" alt="Gallery image 5">
+            <img src="https://via.placeholder.com/900x400?text=Image+6" alt="Gallery image 6">
+          </div>
+        </div>
+      </section>
+
+
+
+      
 
       <!-- About -->
       <section id="about" class="reveal">
@@ -297,3 +346,4 @@
   </script>
 </body>
 </html>
+
